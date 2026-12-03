@@ -1,6 +1,6 @@
 # Awesome Yellow
 
-A curated list of websites made with Datenstrom Yellow.
+A curated list of websites made with  Yellow.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC0](https://img.shields.io/badge/License-CC0-blue.svg)](LICENSE)
@@ -9,9 +9,9 @@ A curated list of websites made with Datenstrom Yellow.
 
 ## About
 
-Datenstrom Yellow is for people who make small websites. 
+Yellow is for people who make small websites. 
 
-This list showcases websites and projects that were created using Datenstrom Yellow.
+This list showcases websites and projects that were created using Yellow as a content management system or static site generator.
 The aim is to demonstrate what you can do with the CMS, and to inspire other users.
 
 Want your website to be listed? [How to contribute](#how-to-contribute). 
@@ -24,7 +24,6 @@ Want your website to be listed? [How to contribute](#how-to-contribute).
 
 From personal websites to extensive product portfolios.
 
-* **[Datenstrom](https://datenstrom.se)** - Datenstrom is a technology manufacturer from Sweden.
 * **[DroidBlind](https://droidblind.de)** - a german-language website for blind android users.  
   *Additional notes:* Uses Wittstock theme and experimental extensions.
 * **[DXR](https://dxr.rocks/)** - German design agency website.
@@ -33,6 +32,7 @@ From personal websites to extensive product portfolios.
 * **[Frohsinn Hofheim](https://frohsinnhofheim.de/)** - community association website from Hofheim, germany.
 * **[M45 Development](https://m45.dev)** - Software for the niche, made in the east of germany.  
   *Additional notes:* Multi-language de/en, uses Wittstock theme and experimental extensions.
+* **[Mayberg](https://mayberg.se)** - Technology consulting company for people and organisations.
 * **[Mytago](https://www.mytago.cz/)** - The website of a Czech publisher specializing in gamebooks and tabletop role-playing games (RPGs). It also includes a newsletter, a blog and information about where you can buy their products.
 * **[Zeitpause](https://www.zeitpause.de)** — a  website by photographer Markus Hübner.
 
