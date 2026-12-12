@@ -48,6 +48,8 @@ Beautiful landing pages made with Yellow.
 These websites primarily feature a regularly updated weblog.
 
 * **[Hendrik Hasse](https://vomran.de/)** - A blog about trivialities and everyday life in pictures and words.
+* **[Indonesisch Kochen](https://indonesischkochen.com)** - Food blog about indonesian cuisine with 400+ posts. Features automatic generation of valid Recipe and FAQ schema markup when creating posts.  
+  *Setup & Extensions:* Image, Sitemap, customized Stockholm theme, and a custom-built GDPR/PUR-model cookie consent banner that strictly blocks all ads and tracking cookies until the user clicks "Weiter mit Werbung" (or chooses an ad-free subscription).
 * **[Monica's Home](https://cellio.org/)** - Blog by Monica Cellio. Her thoughts on life, society, technology and also travel photos.
 * **[Pablo Morales](https://lifeofpablo.com)** - an IT nerd who enjoys physical & analog media, enjoys traveling and new song recommendations.
 * **[Robbenradio](https://robbenradio.de)** - A personal blog by Steffen Schultz that brings together his web and audio projects, mainly focused on radio and podcast.
