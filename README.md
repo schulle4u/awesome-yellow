@@ -16,14 +16,12 @@ The aim is to demonstrate what you can do with the CMS, and to inspire other use
 
 Want your website to be listed? [How to contribute](#how-to-contribute). 
 
----
-
-## Showcase
-
-### General websites
+## Websites
 
 From personal websites to extensive product portfolios.
 
+* **[Dialegesthai](https://mondodomani.org/dialegesthai/)** - Online journal of philosophy from Italy.  
+  *Additional notes:* With over 1000 pages one of the bigger websites on this list.
 * **[DroidBlind](https://droidblind.de)** - a german-language website for blind android users.  
   *Additional notes:* Uses Wittstock theme and experimental extensions.
 * **[DXR](https://dxr.rocks/)** - German design agency website.
@@ -32,18 +30,18 @@ From personal websites to extensive product portfolios.
 * **[Frohsinn Hofheim](https://frohsinnhofheim.de/)** - community association website from Hofheim, germany.
 * **[M45 Development](https://m45.dev)** - Software for the niche, made in the east of germany.  
   *Additional notes:* Multi-language de/en, uses Wittstock theme and experimental extensions.
-* **[Mayberg](https://mayberg.se)** - Technology consulting company for people and organisations.
 * **[Mytago](https://www.mytago.cz/)** - The website of a Czech publisher specializing in gamebooks and tabletop role-playing games (RPGs). It also includes a newsletter, a blog and information about where you can buy their products.
 * **[Zeitpause](https://www.zeitpause.de)** — a  website by photographer Markus Hübner.
 
-### One-pagers
+## Wikis
 
-Beautiful landing pages made with Yellow.
+These websites primarily share knowledge and art.
 
-* **[Roland Grün](https://rgruen.de)** - editor, author, and writer from germany.
-* **[Sparta Cykel](https://spartacykel.com/)** - bike shop in Lund, sweden.
+* **[juhrb1](https://juhrb.in/)** - A personal wiki about art, music and cinema from France.
+* **[Louis-Bar-Syndrom](https://louis-bar-syndrom.info)** - An information page about Louis-Bar-Syndrom in German. 
+* **[Mayberg](https://mayberg.se)** - Technology consulting company for people and organisations.
 
-### Blogs
+## Blogs
 
 These websites primarily feature a regularly updated weblog.
 
@@ -57,21 +55,12 @@ These websites primarily feature a regularly updated weblog.
 * **[Viacheslav Bulynkin](https://bva.dyndns.info)** - a blog in Russian language. Mostly about IT, devops and sysadmin stuff.
 * **[Unokay Comics](https://unokay.com/)** - A webcomic series that follows the lives of stranded 1970s Daleks, dog-headed police officers, and mischievous cats.
 
-### Journals
+## Others
 
-Websites for sharing articles, documents and files.
+Beautiful one-pagers and other websites made with Yellow.
 
-* **[Dialegesthai](https://mondodomani.org/dialegesthai/)** - Online journal of philosophy from Italy.  
-  *Additional notes:* With over 1000 pages one of the bigger websites on this list.
-
-### Wikis
-
-Websites for sharing knowledge in a wiki.
-
-* **[juhrb1](https://juhrb.in/)** - A personal wiki about art, music and cinema from France.
-* **[Louis-Bar-Syndrom](https://louis-bar-syndrom.info)** - An information page about Louis-Bar-Syndrom in German. 
-
----
+* **[Roland Grün](https://rgruen.de)** - editor, author, and writer from germany.
+* **[Sparta Cykel](https://spartacykel.com/)** - bike shop in Lund, sweden.
 
 ## How to contribute
 
